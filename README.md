@@ -1,28 +1,3 @@
-<!-- multilingual-discovery:start -->
-**magpie** — magpie is a local AI model gateway and app for configuring coding agents, connecting provider accounts, organizing routing groups and inspecting usage.
-
-[English](README.md) · [日本語](docs/i18n/README.ja.md) · [한국어](docs/i18n/README.ko.md) · [简体中文](README.zh-CN.md)
-
-日本語: 複数のコーディングエージェントのモデル設定、プロバイダーのアカウント、ルーティングと使用量を管理するローカルアプリです。
-
-Fork of [yetone/magpie](https://github.com/yetone/magpie). See the linked project documentation for upstream authorship, distribution and license terms.
-
-**Start here:** [Quick start](README.md#quick-start) · [Command and configuration reference](docs/reference.md) · [License](LICENSE)
-
-<details>
-<summary>Quick answers</summary>
-
-**Does installing this fork change an upstream release?**
-
-No. The download and installer links in the retained README refer to the upstream distribution. This repository is remorser58's source fork.
-
-**Is quota fallback always available?**
-
-No. A next account or configured routing group is required; without one, the provider error reaches the agent. Privacy masking is also opt-in.
-
-</details>
-<!-- multilingual-discovery:end -->
-
 <div align="center">
 
 <a href="https://usemagpie.ai"><img src="site/public/img/icon-256.png" width="112" alt="magpie"></a>
